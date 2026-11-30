@@ -1,0 +1,18 @@
+一、訓練設定
+使用 YOLO26n，從預訓練權重 yolo26n.pt 出發，用助教提供的羊駝資料集
+（160 張訓練、40 張驗證）訓練。設定為 epochs=30、imgsz=320、batch=16。
+
+二、mAP50
+訓練完成後，驗證集的 mAP50 為 ____（Precision ____、Recall ____）。
+從 results.png 可以看到，loss 隨 epoch 下降，mAP50 逐步上升
+（約在第 __ 個 epoch 趨於穩定）。
+
+三、訓練前後差別
+訓練前（Lab9-2_before.jpg）：預訓練模型用 COCO 的 80 類訓練，
+不包含羊駝，所以結果是 ________（例如：被認成 sheep、信心 __；或完全沒有框）。
+訓練後（Lab9-2_after.jpg）：同一張圖被正確標成 alpaca，
+信心分數 ____，框的位置 ________（貼合／偏大／偏小）。
+
+四、混淆矩陣
+confusion_matrix.png 顯示 alpaca 類別的正確偵測比例為 ____，
+漏掉的部分主要被判為背景（background）。
