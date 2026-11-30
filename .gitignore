@@ -1,7 +1,9 @@
 venv/
 .venv/
 .env
+cookies.txt
 __pycache__/
 *.pyc
-venv/
-venv/
+
+# Lab9：YOLO 模型檔不要上傳
+*.pt
